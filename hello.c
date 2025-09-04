@@ -1,6 +1,9 @@
 #include <stdio.h>
 
+void greet() {
+	printf("Bye, World!\n");
+}
 main() {
-	printf("Hello, World!\n");
+	greet();
 	return 0;
 }
