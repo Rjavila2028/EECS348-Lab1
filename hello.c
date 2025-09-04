@@ -3,7 +3,7 @@
 void greet() {
 	printf("Bye, World!\n");
 }
-main() {
+int main() {
 	greet();
 	return 0;
 }
